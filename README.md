@@ -1,0 +1,2 @@
+# gurukirpadecorate
+vkscom.click hosting
